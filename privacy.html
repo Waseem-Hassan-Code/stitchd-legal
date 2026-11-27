@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy · Stitchd</title>
+<meta name="description" content="How Stitchd collects, uses and protects your data." />
+<meta name="theme-color" content="#2563EB" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%201024%201024%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%221024%22%20height%3D%221024%22%20rx%3D%22230%22%20fill%3D%22%232563EB%22%2F%3E%3Cg%20transform%3D%22translate(0%2026)%22%3E%3Crect%20x%3D%22322%22%20y%3D%22236%22%20width%3D%22380%22%20height%3D%22500%22%20rx%3D%2256%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22330%22%20width%3D%22170%22%20height%3D%2230%22%20rx%3D%2215%22%20fill%3D%22%232563EB%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22402%22%20width%3D%22240%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23C7D7FE%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22452%22%20width%3D%22210%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23C7D7FE%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22502%22%20width%3D%22240%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23C7D7FE%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22574%22%20width%3D%22150%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23DBE7FF%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22624%22%20width%3D%22190%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23DBE7FF%22%2F%3E%3Cpath%20d%3D%22M716%20226C724%20282%20744%20302%20800%20310C744%20318%20724%20338%20716%20394C708%20338%20688%20318%20632%20310C688%20302%20708%20282%20716%20226Z%22%20fill%3D%22%23FDE68A%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2214%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" />
+<style>
+:root { --bg:#F7F8FA; --surface:#FFFFFF; --muted-surface:#F2F4F7; --border:#E6E9EF; --text:#0F172A; --muted:#5B6576;
+  --primary:#2563EB; --primary-soft:#EAF1FF; --success:#16A34A; --success-soft:#DCFCE7; --warning:#D97706; --warning-soft:#FEF3C7;
+  --hero:#2563EB; --shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.05); color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0B1220; --surface:#111A2B; --muted-surface:#162236; --border:#1E2A40; --text:#E8EDF5; --muted:#94A3B8;
+    --primary:#60A5FA; --primary-soft:rgba(59,130,246,.16); --success:#22C55E; --success-soft:rgba(34,197,94,.16);
+    --warning:#F59E0B; --warning-soft:rgba(245,158,11,.16); --hero:#1D4ED8; --shadow:none; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased;
+  font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+a { color: var(--primary); text-underline-offset: 3px; }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: saturate(180%) blur(12px); -webkit-backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid var(--border); }
+.top .in { max-width: 880px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; letter-spacing: -.4px; color: var(--text); text-decoration: none; }
+.brand svg { border-radius: 10px; }
+.top nav { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+.top nav a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14px; padding: 7px 12px; border-radius: 999px; }
+.top nav a:hover { background: var(--muted-surface); color: var(--text); }
+.top nav a.on { background: var(--primary-soft); color: var(--primary); }
+main { max-width: 880px; margin: 0 auto; padding: 28px 20px 72px; }
+.hero { position: relative; overflow: hidden; background: var(--hero); color: #fff; border-radius: 28px; padding: 40px 36px; }
+.hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.08); }
+.hero::before { width: 420px; height: 420px; right: -140px; top: -200px; }
+.hero::after { width: 260px; height: 260px; left: -120px; bottom: -170px; background: rgba(255,255,255,.06); }
+.hero > * { position: relative; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.16); border-radius: 999px;
+  padding: 5px 12px; font-size: 13px; font-weight: 700; letter-spacing: .3px; }
+.hero h1 { margin: 16px 0 10px; font-size: clamp(32px, 6vw, 46px); line-height: 1.08; letter-spacing: -1.4px; font-weight: 800; }
+.hero p { margin: 0; max-width: 620px; font-size: 17px; opacity: .9; }
+.meta { margin-top: 18px; font-size: 14px; opacity: .8; }
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0 8px; }
+.tilecard { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 18px; box-shadow: var(--shadow); }
+.tilecard b { display: block; margin: 12px 0 4px; font-size: 16px; letter-spacing: -.2px; }
+.tilecard span { color: var(--muted); font-size: 14.5px; line-height: 1.5; }
+.ico { width: 42px; height: 42px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center;
+  background: var(--primary-soft); color: var(--primary); flex: none; }
+.ico.g { background: var(--success-soft); color: var(--success); } .ico.a { background: var(--warning-soft); color: var(--warning); }
+.toc { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 18px 22px; margin: 22px 0; box-shadow: var(--shadow); }
+.toc b { font-size: 12px; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+.toc ol { margin: 10px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4px 18px; counter-reset: s; }
+.toc li { counter-increment: s; }
+.toc a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 15px; }
+.toc a::before { content: counter(s, decimal-leading-zero); color: var(--primary); font-weight: 700; font-size: 13px; margin-right: 10px; }
+.toc a:hover { color: var(--primary); }
+section { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 24px 26px; margin-top: 16px; box-shadow: var(--shadow); }
+section h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; font-size: 21px; letter-spacing: -.4px; line-height: 1.3; }
+section p { margin: 10px 0; }
+section ul, section ol { margin: 8px 0; padding-left: 22px; }
+section li { margin: 7px 0; }
+section li::marker { color: var(--primary); }
+.service { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid var(--border); }
+.service:first-of-type { border-top: 0; padding-top: 4px; }
+.service .ico { width: 36px; height: 36px; border-radius: 11px; }
+.service b { display: block; letter-spacing: -.1px; }
+.service span { color: var(--muted); font-size: 15px; }
+.note { display: flex; gap: 12px; background: var(--primary-soft); border-radius: 16px; padding: 14px 16px; margin-top: 14px; font-size: 15px; }
+.note svg { color: var(--primary); flex: none; margin-top: 3px; }
+.steps { counter-reset: st; list-style: none; padding: 0; }
+.steps li { counter-increment: st; display: flex; gap: 14px; align-items: flex-start; margin: 12px 0; }
+.steps li::before { content: counter(st); width: 30px; height: 30px; border-radius: 50%; background: var(--primary); color: #fff;
+  font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.btn { display: inline-flex; align-items: center; gap: 10px; background: var(--primary); color: #fff; text-decoration: none;
+  font-weight: 700; border-radius: 14px; padding: 13px 20px; margin-top: 8px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 22px; }
+.cards a { text-decoration: none; color: var(--text); }
+.cards .tilecard { height: 100%; transition: transform .15s ease, border-color .15s ease; }
+.cards a:hover .tilecard { transform: translateY(-2px); border-color: var(--primary); }
+footer { max-width: 880px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+footer .brand { font-size: 15px; }
+@media (max-width: 640px) {
+  .top .in { flex-wrap: wrap; gap: 8px; } .top nav { margin-left: 0; width: 100%; overflow-x: auto; flex-wrap: nowrap; }
+  .hero { padding: 30px 22px; border-radius: 22px; } section { padding: 20px 18px; border-radius: 18px; }
+}
+@media print { .top, .toc, footer { display: none; } section, .tilecard { box-shadow: none; break-inside: avoid; } .hero { color: #000; background: none; padding: 0; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#2563EB"/><g transform="translate(0 26)"><rect x="322" y="236" width="380" height="500" rx="56" fill="#fff"/><rect x="392" y="330" width="170" height="30" rx="15" fill="#2563EB"/><rect x="392" y="402" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="452" width="210" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="502" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="574" width="150" height="22" rx="11" fill="#DBE7FF"/><rect x="392" y="624" width="190" height="22" rx="11" fill="#DBE7FF"/><path d="M716 226C724 282 744 302 800 310C744 318 724 338 716 394C708 338 688 318 632 310C688 302 708 282 716 226Z" fill="#FDE68A" stroke="#fff" stroke-width="14" stroke-linejoin="round"/></g></svg>Stitchd</a><nav aria-label="Legal pages"><a href="privacy.html" class="on" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav></div></header>
+<main>
+<div class="hero"><span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> Your data, explained simply</span><h1>Privacy Policy</h1><p>What Stitchd collects, why, who helps us process it, and the choices you have. No legal maze: just how the app actually works.</p><div class="meta">Last updated 27 November 2026</div></div>
+<div class="glance"><div class="tilecard"><span class="ico g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg></span><b>Never sold</b><span>We do not sell your data or use your CV for advertising.</span></div><div class="tilecard"><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 4.2-2.7M10.7 5.1A15 15 0 0 1 22 8.8M5 12.9a10 10 0 0 1 5.2-2.7M16.8 11.4A10 10 0 0 1 19 12.9M12 20h.01"/></svg></span><b>Offline option</b><span>With offline AI, your text never leaves your phone.</span></div><div class="tilecard"><span class="ico a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg></span><b>Delete anytime</b><span>Remove saved resumes or your whole account whenever you like.</span></div></div><nav class="toc" aria-label="Contents"><b>On this page</b><ol><li><a href="#collect">What we collect</a></li><li><a href="#use">How we use it</a></li><li><a href="#services">Services that process your data</a></li><li><a href="#keep">How long we keep it</a></li><li><a href="#choices">Your choices and rights</a></li><li><a href="#security">Security</a></li><li><a href="#children">Children</a></li><li><a href="#changes">Changes to this policy</a></li><li><a href="#contact">Contact</a></li></ol></nav><section id="collect"><h2><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>What we collect</h2>
+<ul>
+  <li><b>Account details</b>: your name and email address, and a securely hashed password. An account is needed to use Stitchd.</li>
+  <li><b>Content you provide</b>: resume text, uploaded resume files (PDF or Word), job descriptions, the answers you give the resume builder, and details for letters and application emails (such as a company name or hiring manager).</li>
+  <li><b>Saved resumes</b>: versions you choose to save to your History.</li>
+  <li><b>Purchase status</b>: whether you have an active Pro subscription. Payment details are handled by Google Play and never reach us.</li>
+  <li><b>Technical data</b>: a daily count of your free AI uses and your app settings (such as language and AI mode), kept on your phone, and the app integrity check described below.</li>
+</ul>
+<p>Your optional CV photo is kept only on your phone. It is never uploaded or saved to your History.</p></section>
+<section id="use"><h2><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8L4 11l6.1 2.2L12 19l1.9-5.8L20 11l-6.1-2.2z"/></svg></span>How we use it</h2>
+<ul>
+  <li>To tailor your resume, score it against a job, build new resumes, and write cover letters, other letters and application emails.</li>
+  <li>To keep you signed in, store the resumes you save and recognise your subscription.</li>
+  <li>To apply fair-use limits on the free plan and keep the service secure.</li>
+</ul>
+<div class="note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><span>We do not sell your data. Your resumes, job descriptions, letters and emails are never used for advertising. The free plan shows ads (see Google AdMob below); Pro has no ads.</span></div></section>
+<section id="services"><h2><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 7h.01M7 18h.01"/></svg></span>Services that process your data</h2>
+<div class="service"><span class="ico "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8L4 11l6.1 2.2L12 19l1.9-5.8L20 11l-6.1-2.2z"/></svg></span><div><b>Google Gemini, through Google Firebase AI Logic</b><span>Generates AI content when you use online AI. Resume, job, letter and email text, and uploaded PDF files, are sent to Google for processing. On the free Gemini tier, Google may use submitted content to improve its products.</span></div></div>
+<div class="service"><span class="ico g"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 4.2-2.7M10.7 5.1A15 15 0 0 1 22 8.8M5 12.9a10 10 0 0 1 5.2-2.7M16.8 11.4A10 10 0 0 1 19 12.9M12 20h.01"/></svg></span><div><b>Offline AI (Qwen or Gemma, on your phone)</b><span>If you download an offline model and use it, your text is processed entirely on your phone and is not sent to anyone. Models are downloaded from Hugging Face; the download itself shares your IP address with Hugging Face, as any download does.</span></div></div>
+<div class="service"><span class="ico "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>Firebase App Check with Google Play Integrity</b><span>Confirms that requests come from the genuine Stitchd app.</span></div></div>
+<div class="service"><span class="ico "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 7h.01M7 18h.01"/></svg></span><div><b>Supabase</b><span>Stores your account and the resumes you save to History.</span></div></div>
+<div class="service"><span class="ico "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><div><b>RevenueCat and Google Play</b><span>Handle Pro subscriptions and tell the app whether yours is active.</span></div></div>
+<div class="service"><span class="ico "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><b>Your mail app (Send application)</b><span>When you send an application, Stitchd opens your own mail app (such as Gmail) with the email and your CV attached. The email is sent by your mail app only when you tap Send. We do not see or store the recipient, the email or the attachments.</span></div></div>
+<div class="service"><span class="ico "><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span><div><b>Voice typing</b><span>When you tap Speak, your phone's speech recognition service (Google on Android) turns your voice into text. Audio is processed by that service, or on the phone if it has the offline language pack, and is not sent to or stored by us. The microphone is used only while voice typing is on.</span></div></div>
+<div class="service"><span class="ico a"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span><div><b>Google AdMob (free plan only)</b><span>Shows an ad before a free-plan user downloads a CV. AdMob may collect your device's advertising ID, approximate location (from your IP address) and how you interact with ads, to show and measure ads. In the EEA and UK you are asked for consent first and can change it any time in Account, Ad privacy choices. You can reset or delete your advertising ID in your phone's settings. See <a href="https://policies.google.com/technologies/ads">how Google uses data in ads</a>.</span></div></div></section>
+<section id="keep"><h2><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>How long we keep it</h2>
+<ul>
+  <li>Resume, job, letter and email text sent for AI processing is not stored by us, unless you save a resume to your History.</li>
+  <li>Uploaded files are read on your phone. PDF files are sent to Google for reading and are not stored by us.</li>
+  <li>Account data and saved resumes are kept until you delete them or delete your account.</li>
+  <li>Data kept on your phone (CV photo, drafts, settings, offline models) stays there until you delete it in the app or uninstall Stitchd.</li>
+</ul></section>
+<section id="choices"><h2><span class="ico g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span>Your choices and rights</h2>
+<ul>
+  <li>Delete saved resumes at any time in the History screen.</li>
+  <li>Use offline AI if you prefer your text never to leave your phone.</li>
+  <li>Delete your account in the app (Settings, Profile, Delete account) or as described on our <a href="delete-account.html">account deletion page</a>. This permanently removes your account and saved resumes.</li>
+  <li>Ask for a copy of your data, or for a correction, by emailing <a href="mailto:support@example.com?subject=Privacy%20request">support@example.com</a>. We reply within 30 days.</li>
+</ul></section>
+<section id="security"><h2><span class="ico g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>Security</h2><p>All data is sent over encrypted connections (HTTPS). Passwords are never stored in plain text. Access to stored data is limited to your own account.</p></section>
+<section id="children"><h2><span class="ico a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M9 22v-6H7l2-7h6l2 7h-2v6"/></svg></span>Children</h2><p>Stitchd is meant for adults looking for work and is not directed at children under 16. We do not knowingly collect their data. If you believe a child has given us data, contact us and we will delete it.</p></section>
+<section id="changes"><h2><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span>Changes to this policy</h2><p>If we change how we handle data, we will update this page and the date at the top. Significant changes are also shown in the app.</p></section>
+<section id="contact"><h2><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>Contact</h2><p>Stitchd is provided by the Stitchd team. For any privacy question or request, email <a href="mailto:support@example.com?subject=Privacy%20question">support@example.com</a>.</p></section>
+</main>
+<footer><span class="brand"><svg width="22" height="22" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#2563EB"/><g transform="translate(0 26)"><rect x="322" y="236" width="380" height="500" rx="56" fill="#fff"/><rect x="392" y="330" width="170" height="30" rx="15" fill="#2563EB"/><rect x="392" y="402" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="452" width="210" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="502" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="574" width="150" height="22" rx="11" fill="#DBE7FF"/><rect x="392" y="624" width="190" height="22" rx="11" fill="#DBE7FF"/><path d="M716 226C724 282 744 302 800 310C744 318 724 338 716 394C708 338 688 318 632 310C688 302 708 282 716 226Z" fill="#FDE68A" stroke="#fff" stroke-width="14" stroke-linejoin="round"/></g></svg>Stitchd</span><span>© 2026 the Stitchd team</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="mailto:support@example.com">Contact</a></footer>
+</body>
+</html>

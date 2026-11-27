@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Legal and privacy · Stitchd</title>
+<meta name="description" content="Privacy policy, terms of use and account deletion for Stitchd." />
+<meta name="theme-color" content="#2563EB" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%201024%201024%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%221024%22%20height%3D%221024%22%20rx%3D%22230%22%20fill%3D%22%232563EB%22%2F%3E%3Cg%20transform%3D%22translate(0%2026)%22%3E%3Crect%20x%3D%22322%22%20y%3D%22236%22%20width%3D%22380%22%20height%3D%22500%22%20rx%3D%2256%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22330%22%20width%3D%22170%22%20height%3D%2230%22%20rx%3D%2215%22%20fill%3D%22%232563EB%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22402%22%20width%3D%22240%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23C7D7FE%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22452%22%20width%3D%22210%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23C7D7FE%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22502%22%20width%3D%22240%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23C7D7FE%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22574%22%20width%3D%22150%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23DBE7FF%22%2F%3E%3Crect%20x%3D%22392%22%20y%3D%22624%22%20width%3D%22190%22%20height%3D%2222%22%20rx%3D%2211%22%20fill%3D%22%23DBE7FF%22%2F%3E%3Cpath%20d%3D%22M716%20226C724%20282%20744%20302%20800%20310C744%20318%20724%20338%20716%20394C708%20338%20688%20318%20632%20310C688%20302%20708%20282%20716%20226Z%22%20fill%3D%22%23FDE68A%22%20stroke%3D%22%23fff%22%20stroke-width%3D%2214%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" />
+<style>
+:root { --bg:#F7F8FA; --surface:#FFFFFF; --muted-surface:#F2F4F7; --border:#E6E9EF; --text:#0F172A; --muted:#5B6576;
+  --primary:#2563EB; --primary-soft:#EAF1FF; --success:#16A34A; --success-soft:#DCFCE7; --warning:#D97706; --warning-soft:#FEF3C7;
+  --hero:#2563EB; --shadow:0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.05); color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0B1220; --surface:#111A2B; --muted-surface:#162236; --border:#1E2A40; --text:#E8EDF5; --muted:#94A3B8;
+    --primary:#60A5FA; --primary-soft:rgba(59,130,246,.16); --success:#22C55E; --success-soft:rgba(34,197,94,.16);
+    --warning:#F59E0B; --warning-soft:rgba(245,158,11,.16); --hero:#1D4ED8; --shadow:none; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased;
+  font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+a { color: var(--primary); text-underline-offset: 3px; }
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: saturate(180%) blur(12px); -webkit-backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid var(--border); }
+.top .in { max-width: 880px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; letter-spacing: -.4px; color: var(--text); text-decoration: none; }
+.brand svg { border-radius: 10px; }
+.top nav { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
+.top nav a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14px; padding: 7px 12px; border-radius: 999px; }
+.top nav a:hover { background: var(--muted-surface); color: var(--text); }
+.top nav a.on { background: var(--primary-soft); color: var(--primary); }
+main { max-width: 880px; margin: 0 auto; padding: 28px 20px 72px; }
+.hero { position: relative; overflow: hidden; background: var(--hero); color: #fff; border-radius: 28px; padding: 40px 36px; }
+.hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.08); }
+.hero::before { width: 420px; height: 420px; right: -140px; top: -200px; }
+.hero::after { width: 260px; height: 260px; left: -120px; bottom: -170px; background: rgba(255,255,255,.06); }
+.hero > * { position: relative; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.16); border-radius: 999px;
+  padding: 5px 12px; font-size: 13px; font-weight: 700; letter-spacing: .3px; }
+.hero h1 { margin: 16px 0 10px; font-size: clamp(32px, 6vw, 46px); line-height: 1.08; letter-spacing: -1.4px; font-weight: 800; }
+.hero p { margin: 0; max-width: 620px; font-size: 17px; opacity: .9; }
+.meta { margin-top: 18px; font-size: 14px; opacity: .8; }
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0 8px; }
+.tilecard { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 18px; box-shadow: var(--shadow); }
+.tilecard b { display: block; margin: 12px 0 4px; font-size: 16px; letter-spacing: -.2px; }
+.tilecard span { color: var(--muted); font-size: 14.5px; line-height: 1.5; }
+.ico { width: 42px; height: 42px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center;
+  background: var(--primary-soft); color: var(--primary); flex: none; }
+.ico.g { background: var(--success-soft); color: var(--success); } .ico.a { background: var(--warning-soft); color: var(--warning); }
+.toc { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 18px 22px; margin: 22px 0; box-shadow: var(--shadow); }
+.toc b { font-size: 12px; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+.toc ol { margin: 10px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4px 18px; counter-reset: s; }
+.toc li { counter-increment: s; }
+.toc a { text-decoration: none; color: var(--text); font-weight: 500; font-size: 15px; }
+.toc a::before { content: counter(s, decimal-leading-zero); color: var(--primary); font-weight: 700; font-size: 13px; margin-right: 10px; }
+.toc a:hover { color: var(--primary); }
+section { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 24px 26px; margin-top: 16px; box-shadow: var(--shadow); }
+section h2 { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; font-size: 21px; letter-spacing: -.4px; line-height: 1.3; }
+section p { margin: 10px 0; }
+section ul, section ol { margin: 8px 0; padding-left: 22px; }
+section li { margin: 7px 0; }
+section li::marker { color: var(--primary); }
+.service { display: flex; gap: 14px; padding: 14px 0; border-top: 1px solid var(--border); }
+.service:first-of-type { border-top: 0; padding-top: 4px; }
+.service .ico { width: 36px; height: 36px; border-radius: 11px; }
+.service b { display: block; letter-spacing: -.1px; }
+.service span { color: var(--muted); font-size: 15px; }
+.note { display: flex; gap: 12px; background: var(--primary-soft); border-radius: 16px; padding: 14px 16px; margin-top: 14px; font-size: 15px; }
+.note svg { color: var(--primary); flex: none; margin-top: 3px; }
+.steps { counter-reset: st; list-style: none; padding: 0; }
+.steps li { counter-increment: st; display: flex; gap: 14px; align-items: flex-start; margin: 12px 0; }
+.steps li::before { content: counter(st); width: 30px; height: 30px; border-radius: 50%; background: var(--primary); color: #fff;
+  font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.btn { display: inline-flex; align-items: center; gap: 10px; background: var(--primary); color: #fff; text-decoration: none;
+  font-weight: 700; border-radius: 14px; padding: 13px 20px; margin-top: 8px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 22px; }
+.cards a { text-decoration: none; color: var(--text); }
+.cards .tilecard { height: 100%; transition: transform .15s ease, border-color .15s ease; }
+.cards a:hover .tilecard { transform: translateY(-2px); border-color: var(--primary); }
+footer { max-width: 880px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
+footer .brand { font-size: 15px; }
+@media (max-width: 640px) {
+  .top .in { flex-wrap: wrap; gap: 8px; } .top nav { margin-left: 0; width: 100%; overflow-x: auto; flex-wrap: nowrap; }
+  .hero { padding: 30px 22px; border-radius: 22px; } section { padding: 20px 18px; border-radius: 18px; }
+}
+@media print { .top, .toc, footer { display: none; } section, .tilecard { box-shadow: none; break-inside: avoid; } .hero { color: #000; background: none; padding: 0; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="index.html"><svg width="34" height="34" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#2563EB"/><g transform="translate(0 26)"><rect x="322" y="236" width="380" height="500" rx="56" fill="#fff"/><rect x="392" y="330" width="170" height="30" rx="15" fill="#2563EB"/><rect x="392" y="402" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="452" width="210" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="502" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="574" width="150" height="22" rx="11" fill="#DBE7FF"/><rect x="392" y="624" width="190" height="22" rx="11" fill="#DBE7FF"/><path d="M716 226C724 282 744 302 800 310C744 318 724 338 716 394C708 338 688 318 632 310C688 302 708 282 716 226Z" fill="#FDE68A" stroke="#fff" stroke-width="14" stroke-linejoin="round"/></g></svg>Stitchd</a><nav aria-label="Legal pages"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav></div></header>
+<main>
+<div class="hero"><span class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v5h6M16 13H8M16 17H8"/></svg> Stitchd: CV, Letters &amp; Emails</span><h1>Legal and privacy</h1><p>Everything about how Stitchd handles your data and the terms for using it.</p><div class="meta">Last updated 27 November 2026</div></div>
+<div class="cards">
+<a href="privacy.html"><div class="tilecard"><span class="ico "><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><b>Privacy Policy</b><span>What we collect, why, and the choices you have.</span></div></a>
+<a href="terms.html"><div class="tilecard"><span class="ico g"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M3 7h18M6 7l-3 7a3 3 0 0 0 6 0zM18 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Terms of Use</b><span>The rules for using the app and your Pro subscription.</span></div></a>
+<a href="delete-account.html"><div class="tilecard"><span class="ico a"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg></span><b>Delete your account</b><span>Remove your account and data, with or without the app.</span></div></a>
+</div>
+</main>
+<footer><span class="brand"><svg width="22" height="22" viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#2563EB"/><g transform="translate(0 26)"><rect x="322" y="236" width="380" height="500" rx="56" fill="#fff"/><rect x="392" y="330" width="170" height="30" rx="15" fill="#2563EB"/><rect x="392" y="402" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="452" width="210" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="502" width="240" height="22" rx="11" fill="#C7D7FE"/><rect x="392" y="574" width="150" height="22" rx="11" fill="#DBE7FF"/><rect x="392" y="624" width="190" height="22" rx="11" fill="#DBE7FF"/><path d="M716 226C724 282 744 302 800 310C744 318 724 338 716 394C708 338 688 318 632 310C688 302 708 282 716 226Z" fill="#FDE68A" stroke="#fff" stroke-width="14" stroke-linejoin="round"/></g></svg>Stitchd</span><span>© 2026 the Stitchd team</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="mailto:support@example.com">Contact</a></footer>
+</body>
+</html>
